@@ -29,6 +29,7 @@ En el área del Back:
 * Mappeo de las tablas y entidades y sus relaciones en Java con Spring.
 * Creación de Endpoints custom para búsqueda de productos mediante queries HQL.
 * Creación de DTOs y manejo de serialización y deserialización con Jackson.
+
 En el área del Front:
 * Página y funcionalidad de Favoritos.
 * Barra de búsquedas por ciudad y fecha.
