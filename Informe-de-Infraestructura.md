@@ -1,0 +1,7 @@
+![Proyecto_Integrador drawio](https://user-images.githubusercontent.com/91505260/231552675-f9bbb276-46be-43be-ac34-734477c66cb2.png)
+
+La infraestructura del proyecto Digital Booking se estructuró de acuerdo a las necesidades del cliente y recursos. Su ejecución se llevó acabo empleando herramientas de Amazon; Bucket S3, Hosting Static Web Site y EC2. Para el almacenamiento de las imágenes necesarias para la aplicación web de manera pública, empleamos un Bucket S3 AWS. También, empleamos otro Bucket para el almacenamiento del Front End compilado, para la generación del URL mediante el Hosting Static Web Site.
+
+Por otra parte, para alojar el backend empleamos Amazon Elastic Compute Cloud (EC2), generando de esta manera un entorno informático Ubuntu. Para la ejecución del Backend de la aplicación empleamos Docker donde mediante un contenedor almacenamos el código . Además se empleó Amazon RDS for MySQL, el servicio de base de datos relacional para configurar, utilizar y escalar las implementaciones MySQL en la nube.
+
+Finalmente, automatizar los procesos de integración, entrega y despliegue de la aplicación generamos un Pipeline en Gitlab, el cual cuenta con tres fases build, test y deploy.
